@@ -1,0 +1,11 @@
+<?php
+/**
+ * Copia este archivo como: config/database.local.php
+ * y ajusta tus credenciales de MySQL.
+ */
+
+// define('DB_HOST', '127.0.0.1');
+// define('DB_PORT', 3306);
+// define('DB_NAME', 'arm_gym');
+// define('DB_USER', 'root');
+// define('DB_PASS', 'tu_contraseña');
