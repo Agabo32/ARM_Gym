@@ -8,7 +8,6 @@
 
 <br/>
 
-[![Deploy](https://img.shields.io/badge/🌐_Demo_en_Vivo-arm--gym.vercel.app-f5c518?style=for-the-badge)](https://arm-gym.vercel.app)
 [![Repo](https://img.shields.io/badge/📁_Repositorio-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Agabo32/ARM_Gym)
 
 <br/>
